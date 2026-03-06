@@ -4,9 +4,10 @@ A 3D simulation of a synchronized drone fleet demonstrating spatial coordination
 
 ## 🎥 Simulation Demo
 
-<video src="./demo.mp4" controls="controls" muted="muted" style="max-height: 480px; width: 100%;"></video>
+https://github.com/user-attachments/assets/b87bc8c3-1a9d-4389-b5e1-58beb48b93dc
 
 ## 🛠️ Technologies & Concepts
+
 * **Software:** Blender, Skybrush Add-on
 * **Core Concepts:** Swarm Robotics, Automated Pathfinding, 3D Spatial Coordination, Collision Avoidance
 
